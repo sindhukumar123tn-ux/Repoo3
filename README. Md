@@ -1,0 +1,27 @@
+full stack app with python CITS2819
+
+Full-Stack App with Python
+
+Overview
+
+A simple full-stack web application built using Python and Flask. This project demonstrates frontend and backend integration with a clean and organized structure.
+
+Technologies Used
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- SQLite
+
+Run
+
+pip install -r requirements.txt
+python app.py
+
+Open: "http://127.0.0.1:5000"
+
+Author
+
+Developed for academic and internship purposes.
